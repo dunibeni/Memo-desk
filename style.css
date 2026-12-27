@@ -73,7 +73,7 @@ aside {
     left: 0;
     width: 150px;
     height: 100vh;
-    background: rgba(48, 31, 3);
+    background: #221e18;
     color: #eedbb8;
     border-right: 4px solid #eedbb8;
     padding: 24px 14px;
@@ -82,7 +82,7 @@ aside {
 }
 aside a:hover {
     background: #eedbb8;
-    color: #362307;
+    color: #221e18;
 }
 aside h2 {
     margin: 0 0 12px;
