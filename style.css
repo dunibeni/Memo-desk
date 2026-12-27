@@ -184,3 +184,27 @@ figcaption {
 #left-drawer:hover {
     transform: translateX(-165px);
 }
+#right-drawer {
+    top: 90px;
+    right: -24px;
+    width: 200px;
+    height: 160px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+#right-drawer:hover {
+    transform: translateX(165px);
+}
+#down-drawer {
+    background-color: #413524;
+    bottom: -20px;
+    left: 240px;
+    width: 300px;
+    height: 180px;
+}
+#down-drawer img {
+    object-fit: contain;
+}
+#down-drawer:hover {
+    transform: translateY(160px);
+}
